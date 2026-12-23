@@ -1,0 +1,7 @@
+﻿results,visits,percent,risk_all,risk_high,risk_low,risk_medium,risk_unknown
+pass,576,53.23,0,419,53,85,19
+fail,206,19.04,0,150,25,26,5
+no entry,103,9.52,0,89,5,7,2
+pass w/ conditions,100,9.24,0,73,5,22,0
+out of business,64,5.91,1,36,5,19,3
+not ready,33,3.05,3,20,4,5,1
